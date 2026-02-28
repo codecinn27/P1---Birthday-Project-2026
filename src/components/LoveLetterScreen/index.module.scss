@@ -1,0 +1,187 @@
+.screen {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: color-mix(in srgb, var(--color-primary) 20%, transparent);
+  backdrop-filter: blur(2px);
+  z-index: 0;
+}
+
+.header {
+  position: absolute;
+  top: -10px;
+  left: 0;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.5rem;
+  z-index: 20;
+}
+
+.iconButton {
+  color: #fff;
+  display: flex;
+  width: 2.5rem;
+  height: 2.5rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  background: color-mix(in srgb, #fdf5e6 20%, transparent);
+  backdrop-filter: blur(12px);
+  border: 0;
+}
+
+.card {
+  position: relative;
+  width: 100%;
+  max-width: 32rem;
+  margin: 0 auto;
+  border-radius: 1rem;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 10;
+  border: 2px solid color-mix(in srgb, var(--color-primary) 10%, transparent);
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  backdrop-filter: blur(12px);
+  background-color: rgb(255 255 255 / 0.15);
+  background-image: url('https://www.transparenttextures.com/patterns/parchment.png');
+  background-blend-mode: overlay;
+  background-color: #fdf5e6;
+}
+
+.profileWrap {
+  width: 6rem;
+  height: 6rem;
+  border-radius: 9999px;
+  border: 4px solid color-mix(in srgb, var(--color-primary) 20%, transparent);
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.profileImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.title {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-primary);
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.separator {
+  height: 1px;
+  width: 8rem;
+  background: color-mix(in srgb, var(--color-primary) 20%, transparent);
+  margin-bottom: 1.5rem;
+}
+
+.letterScroll {
+  max-height: 40vh;
+  overflow-y: auto;
+  padding: 0 0.5rem;
+  margin-bottom: 2rem;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.letterScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.letterText {
+  position: static;
+  display: block;
+  margin: 0;
+  font-family: var(--font-serif);
+  color: #1e293b;
+  line-height: 1.625;
+  text-align: center;
+  font-size: 1.125rem;
+  font-style: italic;
+}
+
+.signatureWrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2.5rem;
+}
+
+.signatureHeart {
+  color: var(--color-primary);
+  margin-bottom: 0.25rem;
+}
+
+.signatureText {
+  font-family: var(--font-serif);
+  font-style: italic;
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.actionButton {
+  width: 100%;
+  background: var(--color-primary);
+  color: #fff;
+  font-weight: 700;
+  padding: 1rem 2rem;
+  border-radius: 9999px;
+  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  transition: all 150ms ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  border: 0;
+}
+
+.actionButton:hover {
+  background: var(--color-ruby);
+}
+
+.actionButtonLabel {
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+}
+
+.actionButtonSparkles {
+  transition: transform 150ms ease;
+}
+
+.actionButton:hover .actionButtonSparkles {
+  transform: rotate(12deg);
+}
+
+.particlesLayer {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.particle {
+  position: absolute;
+  color: color-mix(in srgb, var(--color-primary) 20%, transparent);
+}
